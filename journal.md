@@ -74,3 +74,4 @@ pas de lancement de job failure directe
 
 --- bon path fonctionnel ---
 https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/865f30ed392976f9f5866204b32a9590b5b47198
+Vérif bonne
