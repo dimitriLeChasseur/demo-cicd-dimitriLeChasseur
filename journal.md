@@ -61,3 +61,4 @@ Finalizing artifact upload
 Artifact demo-cicd-jar successfully finalized. Artifact ID 16895985559
 Artifact demo-cicd-jar has been successfully uploaded! Final size is 1823810 bytes. Artifact ID is 16895985559
 Artifact download URL: https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/actions/runs/49520604431/artifacts/16895985559
+- Vérif PR TP 07 effectué
