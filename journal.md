@@ -30,3 +30,6 @@ Cache restored successfully
 Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f
 
 -cause : Le 1er run télécharge les dépendances Maven depuis Maven Central et remplit le cache et le 2e run restaure directement l'archive 
+
+### Étape 3 — Matrice JDK
+- Prédiction : Seule la branche "build (25)" compilera car le compilateur JDK 21 de "build (21"` ne supporte pas"--release 25"
