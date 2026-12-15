@@ -67,3 +67,6 @@ Artifact download URL: https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeC
 Run actions/upload-artifact@v7
 Warning: No files were found with the provided path: brrrrrrrrrrrr/*.jar. No artifacts will be uploaded.
 
+--- retirer if-no-files-found: error et mettre un path pas bon ---
+https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/edf5803cf3bfb5568aca74a1485d07dacbfebb64
+pas de lancement de job failure directe
