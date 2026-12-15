@@ -70,3 +70,7 @@ Warning: No files were found with the provided path: brrrrrrrrrrrr/*.jar. No art
 --- retirer if-no-files-found: error et mettre un path pas bon ---
 https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/edf5803cf3bfb5568aca74a1485d07dacbfebb64
 pas de lancement de job failure directe
+
+
+--- bon path fonctionnel ---
+https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/865f30ed392976f9f5866204b32a9590b5b47198
