@@ -1,1 +1,32 @@
 ## TP 07
+
+| Run     | Heure | Durée | Lien du run |
+| ------- | ----- | ----- | ----------- |
+| prévu   | 11:03 | 45s   | —           |
+| 1er run | 11:18 | 24s   | https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/9a61436e6ee736a32793819ceb8ff753946f6f13   |
+| 2e run  | 11:20 | 22s   | https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/9a61436e6ee736a32793819ceb8ff753946f6f13   |
+
+
+
+-1er run : Run actions/setup-java@v4
+Warning: setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+Installed distributions
+Creating settings.xml with server-id: github
+Writing to /home/runner/.m2/settings.xml
+maven cache is not found
+
+-2e run: Run actions/setup-java@v4
+Warning: setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+Installed distributions
+Creating settings.xml with server-id: github
+Writing to /home/runner/.m2/settings.xml
+Cache hit for: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f
+(node:2896) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+Received 19700822 of 23895126 (82.4%), 18.8 MBs/sec
+Received 23895126 of 23895126 (100.0%), 20.4 MBs/sec
+Cache Size: ~23 MB (23895126 B)
+/usr/bin/tar -xf /home/runner/work/_temp/0882ef35-0690-42f2-bcf2-05e6bc80ecf1/cache.tzst -P -C /home/runner/work/demo-cicd-dimitriLeChasseur/demo-cicd-dimitriLeChasseur --use-compress-program unzstd
+Cache restored successfully
+Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a80484cbf4450c57ce808688bc68ea41629cddc6f
+
+-cause : Le 1er run télécharge les dépendances Maven depuis Maven Central et remplit le cache et le 2e run restaure directement l'archive 
