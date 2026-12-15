@@ -33,3 +33,13 @@ Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a8048
 
 ### Étape 3 — Matrice JDK
 - Prédiction : Seule la branche "build (25)" compilera car le compilateur JDK 21 de "build (21"` ne supporte pas"--release 25"
+
+- [ERROR] Failed to execute goal org.apache.maven.plugins:maven-compiler-plugin:3.15.0:compile (default-compile) on project demo-cicd: Fatal error compiling: error: release version 25 not supported -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
+Error: Process completed with exit code 1.
+
