@@ -43,3 +43,21 @@ Cache restored from key: setup-java-Linux-x64-maven-d487742443d557c93d7fb93a8048
 [ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
 Error: Process completed with exit code 1.
 
+### Étape 4 - prédiction
+
+je pense le job sera vert et la section Artifacts du run n'affichera aucun artifact
+
+
+Run actions/upload-artifact@v7
+With the provided path, there will be 1 file uploaded
+Artifact name is valid!
+Root directory input is valid!
+Uploading artifact: demo-cicd-jar.zip
+Beginning upload of artifact content to blob storage
+Uploaded bytes 1823810
+Finished uploading artifact content to blob storage!
+SHA256 digest of uploaded artifact is 533b07e330f3d2925ebf1fe462e5485e15e6f7dbfa8fb4d1a50322e26905b769
+Finalizing artifact upload
+Artifact demo-cicd-jar successfully finalized. Artifact ID 16895985559
+Artifact demo-cicd-jar has been successfully uploaded! Final size is 1823810 bytes. Artifact ID is 16895985559
+Artifact download URL: https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/actions/runs/49520604431/artifacts/16895985559
