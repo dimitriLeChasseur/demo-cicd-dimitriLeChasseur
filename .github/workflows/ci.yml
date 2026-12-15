@@ -30,9 +30,10 @@ jobs:
       - name: Build and test with Maven
         run: mvn -B verify
 
-      - name: Upload JAR artifact
+- name: Upload JAR artifact
         if: matrix.java == '25'
         uses: actions/upload-artifact@v7
         with:
           name: demo-cicd-jar
-          path: brrrrrrrrrrrr/*.jar
+          path: brrrrrrrrrrrr/demo-cicd-*.jar
+          if-no-files-found: error

@@ -47,7 +47,7 @@ Error: Process completed with exit code 1.
 
 je pense le job sera vert et la section Artifacts du run n'affichera aucun artifact
 
-
+--- sans modifications ---
 Run actions/upload-artifact@v7
 With the provided path, there will be 1 file uploaded
 Artifact name is valid!
@@ -61,3 +61,9 @@ Finalizing artifact upload
 Artifact demo-cicd-jar successfully finalized. Artifact ID 16895985559
 Artifact demo-cicd-jar has been successfully uploaded! Final size is 1823810 bytes. Artifact ID is 16895985559
 Artifact download URL: https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/actions/runs/49520604431/artifacts/16895985559
+
+
+--- retirer if-no-files-found: error et changer le path	--- 
+Run actions/upload-artifact@v7
+Warning: No files were found with the provided path: brrrrrrrrrrrr/*.jar. No artifacts will be uploaded.
+
