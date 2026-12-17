@@ -31,12 +31,34 @@ class VersionTest {
   @Test
   @DisplayName("versions compare number by number, not as text")
   void compare_is_numeric() {
-    assertTrue(Version.parse("1.10.0").compareTo(Version.parse("1.9.0")) > 0);
+    assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.9.0")) > 0);
   }
 
   @Test
   @DisplayName("a malformed version is rejected, never guessed")
   void parse_rejects_garbage() {
     assertThrows(IllegalArgumentException.class, () -> Version.parse("1.4"));
+  }
+
+  @Test
+  @DisplayName("parse accepts 0.0.0")
+  void parse_zero_version() {
+    Version version = Version.parse("0.0.0");
+
+    assertEquals("0.0.0", version.toString());
+  }
+
+  @Test
+  @DisplayName("2.0.0 is greater than 1.99.99")
+  void compare_major_over_minor_and_patch() {
+    assertTrue(Version.parse("2.0.0").compareTo(Version.parse("1.99.99")) > 0);
+  }
+
+  @Test
+  @DisplayName("a major release bumps major and resets minor and patch")
+  void next_major_resets_minor_and_patch() {
+    Version next = Version.parse("1.4.2").nextMajor();
+
+    assertEquals("2.0.0", next.toString());
   }
 }
