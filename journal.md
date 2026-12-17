@@ -75,3 +75,8 @@ pas de lancement de job failure directe
 --- bon path fonctionnel ---
 https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/commit/865f30ed392976f9f5866204b32a9590b5b47198
 Vérif bonne
+
+
+
+## TP 08
+- prédiction : le build passe  au dessus de 80 % meme si l'absence de test explicite sur "nextPatch()" car je pense que le reste de "Version" est déjà testé
