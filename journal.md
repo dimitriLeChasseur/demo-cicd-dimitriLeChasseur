@@ -83,3 +83,5 @@ Vérif bonne
 [WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.67, but expected minimum is 0.80
 
 nextPatch() n'est appelée par aucun test et que certaines branche de Version/parse comme les nombres négatifs oo le format non numérique
+
+erreur avec spotbug : [ERROR] High: Comparison of String parameter using == or != in org.sebsy.cicd.Version.parse(String) [org.sebsy.cicd.Version] At Version.java:[line 21] ES_COMPARING_PARAMETER_STRING_WITH_EQ
