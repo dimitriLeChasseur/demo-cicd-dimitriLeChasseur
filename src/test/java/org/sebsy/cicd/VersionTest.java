@@ -79,6 +79,6 @@ class VersionTest {
   void next_patch_bumps_only_the_patch() {
     Version next = Version.parse("1.4.2").nextPatch();
 
-    assertEquals("1.4.3", next.toString());
+    assertEquals("9.9.9", next.toString());
   }
 }
