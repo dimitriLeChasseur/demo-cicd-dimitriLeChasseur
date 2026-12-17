@@ -81,3 +81,5 @@ Vérif bonne
 ## TP 08
 - prédiction : le build passe  au dessus de 80 % meme si l'absence de test explicite sur "nextPatch()" car je pense que le reste de "Version" est déjà testé
 [WARNING] Rule violated for class org.sebsy.cicd.Version: instructions covered ratio is 0.67, but expected minimum is 0.80
+
+nextPatch() n'est appelée par aucun test et que certaines branche de Version/parse comme les nombres négatifs oo le format non numérique
