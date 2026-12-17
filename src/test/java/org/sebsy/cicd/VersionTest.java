@@ -41,6 +41,18 @@ class VersionTest {
   }
 
   @Test
+  @DisplayName("non-numeric version parts are rejected")
+  void parse_rejects_non_numeric_parts() {
+    assertThrows(IllegalArgumentException.class, () -> Version.parse("a.b.c"));
+  }
+
+  @Test
+  @DisplayName("negative version numbers are rejected")
+  void parse_rejects_negative_numbers() {
+    assertThrows(IllegalArgumentException.class, () -> Version.parse("-1.0.0"));
+  }
+
+  @Test
   @DisplayName("parse accepts 0.0.0")
   void parse_zero_version() {
     Version version = Version.parse("0.0.0");
@@ -60,5 +72,13 @@ class VersionTest {
     Version next = Version.parse("1.4.2").nextMajor();
 
     assertEquals("2.0.0", next.toString());
+  }
+
+  @Test
+  @DisplayName("a fix bumps only the patch")
+  void next_patch_bumps_only_the_patch() {
+    Version next = Version.parse("1.4.2").nextPatch();
+
+    assertEquals("1.4.3", next.toString());
   }
 }
