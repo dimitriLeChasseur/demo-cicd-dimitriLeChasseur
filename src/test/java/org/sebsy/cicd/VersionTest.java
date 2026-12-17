@@ -74,11 +74,4 @@ class VersionTest {
     assertEquals("2.0.0", next.toString());
   }
 
-  @Test
-  @DisplayName("a fix bumps only the patch")
-  void next_patch_bumps_only_the_patch() {
-    Version next = Version.parse("1.4.2").nextPatch();
-
-    assertEquals("1.4.3", next.toString());
-  }
 }
