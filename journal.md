@@ -94,3 +94,16 @@ La règle reproche de comparer un String avec un ==  au lieu de .equals() qui co
 les liens :
 - https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/actions/runs/50058690240/job/154323518899?pr=2
 - https://github.com/dimitriLeChasseur/demo-cicd-dimitriLeChasseur/actions/runs/50058690240/job/154323519637?pr=2
+
+
+-- etape 5 --
+pr fail :
+
+Run dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a
+Action was triggered by pull_request: using SHA from head of source branch
+Check runs will be created with SHA=ea7458e8605e7bfc0477ed1c3c3578c62f1c1904
+Listing all files tracked by git
+Found 9 files tracked by GitHub
+Using test report parser 'java-junit'
+Creating test report Tests (JDK 21)
+Error: Failed test were found and 'fail-on-error' option is set to true
